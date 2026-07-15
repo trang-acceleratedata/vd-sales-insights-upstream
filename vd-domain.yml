@@ -1,0 +1,26 @@
+name: Sales Insights Fabric Upstream
+slug: sales-insights-fabric-upstream
+destination:
+  type: fabric
+  defaultSchema: e2e_question_upstream_rooted
+prodManifestPath: prod-manifest
+repository:
+  url: https://github.com/trang-acceleratedata/vd-sales-insights-upstream.git
+  fullName: trang-acceleratedata/vd-sales-insights-upstream
+  organization: trang-acceleratedata
+  name: vd-sales-insights-upstream
+  installationId: 0
+  defaultBranch: main
+domain:
+  workspaceId: 8f627056-801c-4a19-876a-a9b458ffb7a2
+  workspaceName: vd-dbt-fabricspark-prod
+  lakehouseId: f84a96dd-8b41-4206-a680-9b712d2878da
+  lakehouseName: kuruma_prod_lake
+  schema: e2e_question_upstream_rooted
+  lakehouseSqlEndpoint: zcoepygy7vhunaxjs7ut7gix3m-kzygfdy4qamuvb3kvg2fr75xui.datawarehouse.fabric.microsoft.com
+ephemeral:
+  workspaceId: c4b21992-eb05-45ba-acac-8acc6e563f74
+  workspaceName: intent_new_intent_68759f30
+  lakehouseId: a78406f8-9254-48d7-8e34-3dd3b7f3c26f
+  lakehouseName: lh_new_intent_68759f30
+  schema: e2e_question_upstream_rooted
